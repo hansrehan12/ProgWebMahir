@@ -12,7 +12,7 @@ class HelloController extends Controller
     }
     public function biodata()
     {
-        $nim = "2411501550";
+        $nim = "0000000000";
         $nama = "Raihan Adi Wijiyanto";
         $alamat = "Jakarta";
         return view ('hello', compact('nim','nama','alamat'));

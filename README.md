@@ -11,6 +11,7 @@ Setiap materi dipisahkan ke dalam **branch tersendiri** agar proyek Laravel dan 
 | [`main`](https://github.com/hansrehan12/ProgWebMahir/tree/main) | Laravel (Dasar, CRUD & REST API) | Sistem Informasi Siakad (Routing, Controller, Blade, CRUD & REST API Mahasiswa/Dosen) | Laravel 13, SQLite, Blade, Fetch API |
 | [`pertemuan-11-react-fundamental`](https://github.com/hansrehan12/ProgWebMahir/tree/pertemuan-11-react-fundamental) | Pertemuan 11 | React Fundamental (Component, Props, State, Event, Conditional Rendering, List & Key) | React 19, Vite |
 | [`pertemuan-12-react-lanjutan`](https://github.com/hansrehan12/ProgWebMahir/tree/pertemuan-12-react-lanjutan) | Pertemuan 12 | React Lanjutan (Praktikum Form & Aplikasi Manajemen Mahasiswa) | React 19, Vite |
+| [`pertemuan-13-react-laravel-api`](https://github.com/hansrehan12/ProgWebMahir/tree/pertemuan-13-react-laravel-api) | Pertemuan 13 | Integrasi React + Laravel REST API (CRUD Data Barang) | React 19, Vite, Axios, Bootstrap, Laravel API |
 
 ---
 
@@ -23,6 +24,7 @@ Branch ini berisi proyek **Sistem Informasi Siakad** berbasis Laravel dengan dat
 - **REST API & Client Fetch API**:
   - Endpoint `/api/mahasiswa` (`MahasiswaApiController`, `MahasiswaRequest`, `MahasiswaResource`) beserta tampilan client interaktif di `/mahasiswa-api` (pencarian, pengurutan, pagination, tambah, detail, edit, hapus).
   - Endpoint `/api/dosen` (`DosenApiController`, `DosenRequest`, `DosenResource`) beserta tampilan client interaktif di `/dosen-api`.
+  - Endpoint `/api/barang` (`BarangController`, `BarangRequest`, `BarangSeeder`, `config/cors.php`) untuk integrasi CRUD dengan frontend React pada branch `pertemuan-13-react-laravel-api`.
 
 ### Cara Menjalankan
 

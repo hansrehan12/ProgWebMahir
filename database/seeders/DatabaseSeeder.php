@@ -15,6 +15,7 @@ class DatabaseSeeder extends Seeder
             DosenSeeder::class,
             MataKuliahSeeder::class,
             PengawasSeeder::class,
+            BarangSeeder::class,
         ]);
     }
 }

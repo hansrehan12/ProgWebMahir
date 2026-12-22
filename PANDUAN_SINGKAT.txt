@@ -1,0 +1,43 @@
+PANDUAN SINGKAT INVENTARIS 550 (WINDOWS)
+
+1. UNDUH DAN PASANG JIKA BELUM ADA
+   XAMPP (pilih PHP 8.4.1+)         https://www.apachefriends.org/download.html
+   Composer 2                     https://getcomposer.org/download/
+   Node.js LTS (22.12 atau baru)    https://nodejs.org/en/download
+   Saat memasang Composer, pilih C:\xampp\php\php.exe jika versi PHP-nya cocok.
+   XAMPP lama bisa dipakai untuk database jika PHP 8.4.1+ dipasang terpisah.
+
+2. SIAPKAN DATABASE
+   Ekstrak ZIP. Di XAMPP Control Panel, nyalakan Apache dan MySQL.
+   Buka http://localhost/phpmyadmin, buat database db_inventaris_550,
+   pilih database tersebut, lalu impor db_inventaris_550.sql lewat tab Import.
+   SQL ini sudah berisi tabel dan data awal.
+
+3. JALANKAN BACKEND
+   Buka Command Prompt (CMD) dari folder hasil ekstrak. Jika memakai PHP
+   bawaan XAMPP 8.4.1+, jalankan set "PATH=C:\xampp\php;%PATH%".
+   Jika memakai PHP terpisah, cek bahwa php -v menampilkan 8.4.1 atau lebih baru.
+   Lalu jalankan:
+
+   cd backend
+   composer install
+   copy .env.example .env
+   notepad .env
+
+   Isi DB_USERNAME=root jika memakai akun MySQL bawaan XAMPP.
+   Isi DB_PASSWORD sesuai kata sandi MySQL lokal, atau biarkan kosong jika akun
+   lokal memang tidak memakai kata sandi. Simpan dan tutup Notepad, lalu jalankan:
+
+   php artisan key:generate
+   php artisan serve --host=127.0.0.1 --port=8000
+
+4. JALANKAN FRONTEND
+   Biarkan terminal backend terbuka. Buka CMD kedua dari folder hasil ekstrak:
+
+   cd frontend
+   npm ci
+   copy .env.example .env
+   npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
+
+   Buka dashboard di http://127.0.0.1:5173/
+   Panduan lengkap dan konfigurasi server tersedia di README.md.
